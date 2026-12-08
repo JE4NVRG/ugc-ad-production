@@ -1,0 +1,44 @@
+{
+  "output": "final/final.mp4",
+  "fit": "crop",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "max_pause_s": 0.35,
+  "lufs": -14,
+  "true_peak": -2,
+  "captions": {
+    "enabled": true,
+    "font": "Arial",
+    "size": 72,
+    "primary": "&H00FFFFFF",
+    "outline": "&H00000000",
+    "outline_w": 6,
+    "margin_v": 420,
+    "max_chars_per_line": 22
+  },
+  "clips": [
+    {
+      "src": "shots/01-hook.mp4",
+      "t_in": 0.0,
+      "t_out": 4.0,
+      "caption": "Eu parei de cortar\nvideo na mao",
+      "trim_silences": true
+    },
+    {
+      "src": "shots/02-turn.mp4",
+      "caption": "O script mede o silencio\ne corta sozinho",
+      "trim_silences": true
+    },
+    {
+      "src": "shots/03-payoff.mp4",
+      "caption": "Do upload ao MP4\nem 90 segundos",
+      "trim_silences": false
+    },
+    {
+      "src": "shots/04-cta.mp4",
+      "caption": "Testa no link da bio",
+      "trim_silences": true
+    }
+  ]
+}

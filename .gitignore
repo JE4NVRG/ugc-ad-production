@@ -1,0 +1,13 @@
+# generated media and work dirs
+work/
+final/
+ref/
+shots/
+*.mp4
+*.mov
+*.ass
+
+# python
+__pycache__/
+*.pyc
+.venv/
