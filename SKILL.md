@@ -103,3 +103,8 @@ final/final.mp4      # deliverable
 final/verify/*.png   # QA keyframes
 work/timeline.json   # exact cut times + captions
 ```
+
+## Platform note (Windows / git-bash)
+
+Pass native paths to the scripts (`F:/projeto/clip.mp4`, not `/f/projeto/clip.mp4`). MSYS-style paths reach bash but not the Python interpreter, and the scripts report `clip not found` for a file that exists. The same applies inside `edit.json`.
+
